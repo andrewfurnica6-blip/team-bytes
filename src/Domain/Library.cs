@@ -7,6 +7,10 @@ public class Library
 
   public void AddMedia(Media media)
   {
+    if (FindMedia(media.Id) != null)
+    {
+      throw new Exception("Media already exists.");
+    }
     mediaItems.Add(media);
   }
 
@@ -45,6 +49,10 @@ public class Library
 
   public void AddUser(User user)
   {
+    if (FindUser(user.ssn) != null)
+    {
+      throw new Exception("User already exists.");
+    }
     users.Add(user);
   }
 

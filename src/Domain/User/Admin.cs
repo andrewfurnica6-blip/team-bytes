@@ -1,11 +1,9 @@
 namespace TeamBytes;
 
-public class Admin:User
+public class Admin:Employee
 {
-    private Library library;
-    public Admin(string name, int age, string ssn, Library library) : base(name, age, ssn, UserRole.Admin)
+    public Admin(string name, int age, string ssn, Library library) : base(name, age, ssn, library)
     {
-        this.library = library;
     }
 
     public List<User> ListUsers()

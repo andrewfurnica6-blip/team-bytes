@@ -2,7 +2,7 @@ namespace TeamBytes;
 
 public class Employee:User
 {
-    protected Library library;
+    public Library library;
     public Employee(string name, int age, string ssn, Library library) : base(name, age, ssn, UserRole.Employee)
     {
         this.library = library;
