@@ -300,25 +300,25 @@ public class ConsoleUI
         switch (v[0])
         {
           case "EBook":
-            media = new EBook(id, v[1], v[2], v[3], int.Parse(v[4]));
+            media = new EBook(id, v[1], v[2], v[6], int.Parse(v[8]));
             break;
           case "Movie":
-            media = new Movie(id, v[1], v[2], v[3], TimeSpan.FromMinutes(double.Parse(v[4])));
+            media = new Movie(id, v[1], v[3], v[4], TimeSpan.FromMinutes(double.Parse(v[9])));
             break;
           case "Song":
-            media = new Song(id, v[1], v[2], v[3], TimeSpan.FromSeconds(double.Parse(v[4])));
+            media = new Song(id, v[1], v[10], v[4], TimeSpan.FromSeconds(double.Parse(v[9])));
             break;
           case "Podcast":
-            media = new Podcast(id, v[1], new List<string> { v[2] }, int.Parse(v[3]), false);
+            media = new Podcast(id, v[1], new List<string> { v[20] }, int.Parse(v[22]), false);
             break;
           case "VideoGame":
-            media = new VideoGame(id, v[1], v[2], new List<string> { v[3] }, false);
+            media = new VideoGame(id, v[1], v[4], new List<string> { v[14] }, false);
             break;
           case "App":
-            media = new App(id, v[1], v[2], new List<string> { v[3] }, double.Parse(v[4]));
+            media = new App(id, v[1], v[15], new List<string> { v[14] }, double.Parse(v[16]));
             break;
           case "Image":
-            media = new Image(id, v[1], v[2], DateTime.Parse(v[3]), double.Parse(v[4]));
+            media = new Image(id, v[1], v[17], DateTime.Parse(v[19]), double.Parse(v[16]));
             break;
         }
 
