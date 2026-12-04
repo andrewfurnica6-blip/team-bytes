@@ -44,18 +44,6 @@ team-bytes/
 └── site/                          the browser-based LaTeX editor (GitHub Pages)
 ```
 
-## Writing the report (LaTeX editor)
-
-Open **https://andrewfurnica6-blip.github.io/team-bytes/** to edit the files in `latex/` in your browser.
-
-1. Sign in with your own GitHub token: classic token, **public_repo** scope. The sign-in page links straight to the right GitHub settings page.
-2. Pick a file, edit it, and press **Save & commit** (or Ctrl+S). Every save is a normal git commit under your name.
-3. GitHub Actions compiles every top-level `latex/*.tex` file. About a minute later the PDF shows up under **Show PDF**. The status dot in the top-right corner goes green when the PDF is up to date, or red with a link to the LaTeX log if it didn't compile.
-
-Tips:
-- Keep each sprint in its own `sections/` file so two people rarely edit the same file at once. If someone saved a file after you opened it, the editor warns you instead of silently overwriting their work.
-- Unsaved changes are kept in your browser, so a closed tab doesn't lose work.
-- You can also edit the `.tex` files locally and push with git as usual. The site always shows what's on `main`.
 
 ## Sprints
 
