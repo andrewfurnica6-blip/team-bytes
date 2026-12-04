@@ -11,7 +11,7 @@ We are building a console application for **Sønderborg Library's digital media 
 | Fabio Telesca | [@FabioT551](https://github.com/FabioT551) | Pull and verify the build |
 | *Teammate 3* | *@username* | Pull and verify the build |
 
-## Build and run
+## Build, test and run
 
 Requires the [.NET SDK](https://dotnet.microsoft.com/download) 8.0 or newer.
 
@@ -19,6 +19,7 @@ Requires the [.NET SDK](https://dotnet.microsoft.com/download) 8.0 or newer.
 git clone https://github.com/andrewfurnica6-blip/team-bytes.git
 cd team-bytes
 dotnet build
+dotnet test TeamBytes.sln
 dotnet run --project src
 ```
 
@@ -61,7 +62,7 @@ Tips:
 - [x] **Sprint 1**: Project creation (repo, collaborators, C# project, README)
 - [x] **Sprint 2**: Requirements, verb-noun analysis, CRC cards, UML class diagram (Mermaid)
 - [x] **Sprint 3**: Implement the class diagram in C#
-- [ ] **Sprint 4**: Unit tests
+- [x] **Sprint 4**: Unit tests
 - [ ] **Extensions**: E1 capabilities, E2 sorting, E3 persistence, E4 borrow/return, E5 authentication
 
 Work for Sprint 2 onwards goes on a feature branch and is merged into `main` with a pull request.
