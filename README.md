@@ -59,8 +59,8 @@ Tips:
 ## Sprints
 
 - [x] **Sprint 1**: Project creation (repo, collaborators, C# project, README)
-- [ ] **Sprint 2**: Requirements, verb-noun analysis, CRC cards, UML class diagram (Mermaid)
-- [ ] **Sprint 3**: Implement the class diagram in C#
+- [x] **Sprint 2**: Requirements, verb-noun analysis, CRC cards, UML class diagram (Mermaid)
+- [x] **Sprint 3**: Implement the class diagram in C#
 - [ ] **Sprint 4**: Unit tests
 - [ ] **Extensions**: E1 capabilities, E2 sorting, E3 persistence, E4 borrow/return, E5 authentication
 
